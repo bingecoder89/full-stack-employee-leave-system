@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Dashboard</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Employee Dashboard</h2>
+      <h3>Apply Leave</h3>
+      <select name="leave-type" id="leave-type">
+        <option value="vacation">Vaction</option>
+        <option value="sick-leave" selected>Sick Leave</option>
+      </select>
+      <input type="date" id="start-date" />
+      <input type="date" id="end-date" />
+      <textarea name="reason" id="reason" placeholder="Enter reason"></textarea>
+      <button onclick="applyLeave()">Apply</button>
+
+      <h3>My Leave Requests</h3>
+      <div id="list"></div>
+      <button onclick="logout()">Logout</button>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
