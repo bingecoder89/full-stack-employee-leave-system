@@ -89,7 +89,7 @@ Make sure `.env` is added in `.gitignore`.
 
 ### 1️⃣ Clone the repository
 
-git clone https://github.com/your-username/full-stack-employee-leave-system.git
+git clone https://github.com/bingecoder89/full-stack-employee-leave-system.git
 
 ### 2️⃣ Install dependencies
 
@@ -98,7 +98,7 @@ npm install
 ### 3️⃣ Setup MySQL Database
 
 - Create database
-- Create required tables (users, leaves)
+- Create required tables (users, leave_requests)
 
 ### 4️⃣ Run the server
 
@@ -233,5 +233,6 @@ Sample Data
 
 ## 👤 Author
 
-Ankit Bal  
-Full Stack Developer
+**Ankit Bal**
+
+Full Stack Employee Leave Management System: [https://github.com/bingecoder89/full-stack-employee-leave-system.git](https://github.com/bingecoder89/full-stack-employee-leave-system.git)
